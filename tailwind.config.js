@@ -1,0 +1,2 @@
+/** @type {import('tailwindcss').Config} */
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { ivory: '#FBF8F3', ink: '#1E1B18', muted: '#5C554E', gold: '#B68D40', sage: '#5F6F52', linen: '#F4EFE6', line: '#E6DEC8' }, fontFamily: { display: ['Cormorant Garamond', 'serif'], sans: ['Plus Jakarta Sans', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] } } }, plugins: [] };
